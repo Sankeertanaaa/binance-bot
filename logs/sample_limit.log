@@ -1,0 +1,11 @@
+2026-05-01 22:52:31 | INFO | REQUEST -> BTCUSDT SELL LIMIT qty=0.001 price=90000
+2026-05-01 22:52:31 | INFO | RESPONSE -> {
+  "orderId": 13097142977,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "type": "LIMIT",
+  "side": "SELL",
+  "price": "90000.00",
+  "origQty": "0.0010",
+  "executedQty": "0.0000"
+}

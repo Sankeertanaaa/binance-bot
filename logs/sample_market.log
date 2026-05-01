@@ -1,0 +1,11 @@
+2026-05-01 22:52:52 | INFO | REQUEST -> BTCUSDT BUY MARKET qty=0.001 price=None
+2026-05-01 22:52:52 | INFO | RESPONSE -> {
+  "orderId": 13097143782,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "type": "MARKET",
+  "side": "BUY",
+  "origQty": "0.0010",
+  "executedQty": "0.0000",
+  "avgPrice": "0.00"
+}
