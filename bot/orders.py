@@ -11,13 +11,19 @@ def place_order(client, symbol, side, order_type, quantity, price=None):
                 type="MARKET",
                 quantity=quantity
             )
-        else:
+
+        elif order_type == "LIMIT":
             order = client.futures_create_order(
                 symbol=symbol,
                 side=side,
-                type="MARKET",
-                quantity=quantity
+                type="LIMIT",
+                quantity=quantity,
+                price=price,
+                timeInForce="GTC"
             )
+
+        else:
+            raise ValueError("Invalid order type")
 
         print("FULL RESPONSE:", order)
         logging.info(f"RESPONSE -> {order}")
@@ -25,6 +31,6 @@ def place_order(client, symbol, side, order_type, quantity, price=None):
         return order
 
     except Exception as e:
-        print("ERROR FROM BINANCE:", e)  
+        print("ERROR FROM BINANCE:", e)
         logging.error(f"ERROR -> {str(e)}")
         raise
