@@ -30,24 +30,6 @@ The project demonstrates API integration, validation, logging, and error handlin
 
 ---
 
-## Project Structure
-
-trading_bot/
-│
-├── bot/
-│   ├── client.py
-│   ├── orders.py
-│   ├── validators.py
-│   ├── logging_config.py
-│
-├── cli.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── .env.example
-
----
-
 ## Setup Instructions
 
 1. Clone repository
